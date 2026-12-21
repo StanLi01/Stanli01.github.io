@@ -265,7 +265,7 @@
   <div class="cv-block" style="margin-top:12px">
     <h3>Publications</h3>
     <ol class="pubs" reversed>
-      <li>Osondu, E.S., Olukola, O. (2026). Spatially-Aware Fairness Auditing for Explainable GeoAI. <em>In review.</em></li>
+      <li>Osondu, E.S., Olukola, O., Rahimi, N. (2026). <a href="https://doi.org/10.3390/ijgi15120568" target="_blank">Spatially Aware Fairness Auditing for Explainable GeoAI</a>. <em>ISPRS International Journal of Geo-Information</em>, 15(12), 568.</li>
       <li>Osondu, E.S., Rahman, M.T. (2026). Mapping Recovery After Hurricane Katrina, 2004–2025: A Multi-Temporal Machine Learning and Trajectory-Based Analysis of Greater New Orleans. <em>In review.</em></li>
       <li>Osondu, E.S., Rahman, M.T., Aboagye, N. (2025). Spatial Determinants of Wind Energy Siting and Land Use Implications: Evidence from West Texas for Renewable Energy Policy and Planning. <em>In review.</em></li>
       <li>Osondu, E.S., Aboagye, N. (2025). <a href="http://dx.doi.org/10.47772/IJRISS.2025.908000231" target="_blank">Wildfire Risk Prediction and Assessment in Los Angeles and Ventura Counties, California</a>. <em>IJRIAS</em>, 10(8), 2833–2841.</li>
@@ -321,11 +321,15 @@
       tags: ["Renewable energy", "Spatial analysis", "Land use"]
     },
     {
-      title: "Spatially-Aware Fairness Auditing for Explainable GeoAI",
-      meta: "With Oluseyi Olukola",
-      status: "In review",
-      description: "Develops ways to check whether geospatial AI models perform unevenly across places and communities. The audit accounts for spatial structure, so that bias hidden by overall accuracy scores becomes visible and explainable.",
-      tags: ["GeoAI", "Explainable AI", "Fairness"]
+      title: "Spatially Aware Fairness Auditing for Explainable GeoAI",
+      meta: "With Oluseyi Olukola and Nick Rahimi · ISPRS International Journal of Geo-Information 15(12), 568 · December 2026",
+      status: "Published",
+      description: "Shows that aggregate fairness checks such as demographic parity and equalized odds can miss unfairness concentrated in particular places. The framework combines SHAP explanations with local spatial statistics (Local Moran's I, Getis-Ord Gi*) to find where group disparities cluster, which features drive them, and how they affect resource allocation. Tested on a diabetes-risk model for 78,638 U.S. census tracts, a model that passed equalized-odds checks still made clustered errors in high-minority and high-poverty tracts, driven mainly by limited English proficiency and lack of vehicle access.",
+      tags: ["GeoAI", "Explainable AI", "Fairness", "Spatial statistics"],
+      links: [
+        { label: "Read paper", url: "https://doi.org/10.3390/ijgi15120568" },
+        { label: "Code on GitHub", url: "https://github.com/StanLi01/spatial-fairness-audit" }
+      ]
     }
   ];
 
